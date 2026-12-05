@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Salinas Jewelry</title>
+    <meta
+      name="description"
+      content="Visit Salinas Jewelry at 2720 W 7 Mile Rd, Caledonia, WI. Open Saturday and Sunday, 9am to 5pm. Send us a message about repairs, special orders, or custom pieces."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Montserrat:wght@300;400&family=Oxygen:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="icon" href="favicon.ico" sizes="any" />
+    <link rel="icon" href="favicon-32.png" type="image/png" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  </head>
+  <body class="centered-nav">
+    <header>
+      <nav class="main-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collection</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+
+      <h1>
+        <a href="index.html">
+          <img
+            src="images/salinas-logo-gold.svg"
+            alt="Salinas Jewelry"
+            class="logo"
+          />
+        </a>
+      </h1>
+    </header>
+
+    <main>
+      <div class="contact-layout">
+        <section class="contact">
+          <h2>Visit Us</h2>
+
+          <address class="contact-details">
+            <p class="contact-label">Location</p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=2720+W+7+Mile+Rd+Caledonia+WI+53108"
+              target="_blank"
+              rel="noopener"
+            >
+              La Finca <br />
+              2720 W 7 Mile Rd<br />
+              Caledonia, WI 53108
+            </a>
+
+            <p class="contact-label">Hours</p>
+            <p>Saturday &amp; Sunday: 9am – 5pm</p>
+
+            <p class="contact-label">Email</p>
+            <p>salinasjewelryinq@gmail.com</p>
+          </address>
+        </section>
+
+        <section class="contact-form">
+          <h2>Send Us a Message</h2>
+
+          <form action="https://formspree.io/f/xljnegjl" method="POST">
+            <p class="hidden">
+              <label
+                >Leave this empty:
+                <input name="_gotcha" tabindex="-1" autocomplete="off"
+              /></label>
+            </p>
+
+            <label for="name" class="visually-hidden">Your Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Your Name"
+              autocomplete="name"
+              required
+            />
+
+            <label for="email" class="visually-hidden">Your Email</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Your Email"
+              autocomplete="email"
+              required
+            />
+
+            <label for="message" class="visually-hidden">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="6"
+              placeholder="Message"
+              required
+            ></textarea>
+
+            <button type="submit">Send Message</button>
+          </form>
+        </section>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <p class="footer-line">Contact: salinasjewelryinq@gmail.com</p>
+      <p class="copyright">&copy; 2026 Salinas Jewelry</p>
+    </footer>
+  </body>
+</html>
